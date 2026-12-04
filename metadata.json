@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Lớp học — Công nghệ số & AI",
+  "description": "Ứng dụng điểm danh học sinh và quản lý tài liệu học tập môn Nhập môn Công nghệ số, trí tuệ nhân tạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
